@@ -1,0 +1,10 @@
+const content = {
+    domain: 'foodexpress.com',
+    heading: 'Quick delivery service in dhaka.',
+    title: 'Food Express',
+    description: 'Delicious meals delivered fast',
+    phone: '01712345678',
+    address: 'House 12, Road 5,Banani, Dhaka'
+}
+
+export { content }

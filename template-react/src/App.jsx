@@ -1,17 +1,19 @@
 import './App.css';
+import { content } from './content/content';
 
 const App = () => {
   return (
     <>
 
       {/* header  */}
-      <section>
-        <h1>Quick delivery service in dhaka.</h1>
+      <section style={{marginBottom: '100px'}}>
+        <h2>{content.title}</h2>
+        <h1>{content.heading}</h1>
       </section>
 
       {/* contact  */}
-      <p>Phone: 01712345678</p>
-      <p>Address: House 12, Road 5, Banani, Dhaka</p>
+      <p>Phone: {content.phone}</p>
+      <p>Address: {content.address}</p>
     </>
   );
 };

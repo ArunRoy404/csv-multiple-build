@@ -1,0 +1,9 @@
+const content = {
+    "domain": "techhubbd.com",
+    "title": "Tech Hub BD",
+    "description": "Your trusted tech partner",
+    "phone": "01898765432",
+    "address": "Level 4, Block B,Dhanmondi, Dhaka",
+    "heading": "Quick delivery service in dhaka."
+} 
+    export { content }
